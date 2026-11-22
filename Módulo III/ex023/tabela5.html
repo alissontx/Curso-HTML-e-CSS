@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela 5</title>
+</head>
+
+<style>
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center; 
+}
+
+p {
+    text-align: center; 
+}
+
+table {
+    margin: auto;
+    width: 700px;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+th {
+    background-color: rgba(128, 128, 128, 0.278);
+}
+
+tr {
+    height: 35px;
+}
+
+tr, th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+td, th, tr {
+    padding: 6px 10px;
+}
+
+.destaque{
+    background-color: rgb(30, 221, 221);
+}
+
+col.cnome {
+    background-color: rgb(30, 221, 221);
+}
+
+col.cidade {
+    background-color: rgb(30, 221, 110);
+}
+
+</style>
+
+<body>
+
+   <table>
+        <h1>Primeira opção</h1>
+        <p>Destacar isoladamente as linhas</p>
+        <caption>Cadastro</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Nome</th>
+                <th scope="col">Sexo</th>
+                <th scope="col" class="destaque">Idade</th>
+                <th scope="col">Profissão</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td class="destaque">Alisson</td>
+                <td>M</td>
+                <td>29</td>
+                <td>Programador</td>
+            </tr>
+            <tr>
+                <td>MJ</td>
+                <td class="destaque">F</td>
+                <td>26</td>
+                <td>Consultora de seguros</td>
+            </tr>
+            <tr class="destaque">
+                <td>Rosenilda</td>
+                <td>F</td>
+                <td>52</td>
+                <td>Professora</td>
+            </tr>
+            <tr>
+                <td>Cristiano</td>
+                <td>F</td>
+                <td>55</td>
+                <td>Autônomo</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table>
+
+        <h1>Segunda opção</h1>
+        <p>Destacar as colunas</p>
+        <caption>Cadastro</caption>
+        
+        <colgroup>
+            <col class="cnome">
+            <col class="csexo">
+            <col class="cidade">
+            <col class="Cprof">                 
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th scope="col">Nome</th>
+                <th scope="col">Sexo</th>
+                <th scope="col">Idade</th>
+                <th scope="col">Profissão</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Alisson</td>
+                <td>M</td>
+                <td>29</td>
+                <td>Programador</td>
+            </tr>
+            <tr>
+                <td>MJ</td>
+                <td>F</td>
+                <td>26</td>
+                <td>Consultora de seguros</td>
+            </tr>
+            <tr>
+                <td>Rosenilda</td>
+                <td>F</td>
+                <td>52</td>
+                <td>Professora</td>
+            </tr>
+            <tr>
+                <td>Cristiano</td>
+                <td>F</td>
+                <td>55</td>
+                <td>Autônomo</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+</html>
