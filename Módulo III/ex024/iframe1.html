@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe</title>
+</head>
+
+<style>
+
+iframe {
+    height: 500px;
+    width: 800px;
+
+}
+
+iframe.aula3a {
+    height: 200px;
+    width: 300px;
+    border: 1px solid black;
+}
+
+</style>
+<body>
+    
+    <h1>Primeira possibilidade</h1>
+    <p>Iframe do portfólio normal com borda personalizado pelo CSS</p>
+    <p>O portfólio do Alisson Teixeira está em processo de crescimento, veja: <iframe class="aula3a" src="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/" frameborder="1"></iframe>;</p>
+
+
+    <h1>Segunda possibilidade</h1>
+    <p>Iframe que não é aceito em alguns navegadores ou dispositivos móveis, acrescente um link</p>
+    <iframe src="https://www.google.com/?hl=pt_PT" frameborder="1">
+        <a href="https://www.google.com/?hl=pt_PT">Google</a>.
+        <p>Sua página não é compatível com iframe</p>
+    </iframe>
+
+    <h1>Configurando tamanho </h1>
+    <p>Configurando tamanho em HTML</p>
+    <iframe src="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/" frameborder="0" height="200" width="300">
+    Acesso o <a href="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/">Google</a>.
+    <p>Sua página não é compatível com iframe</p>    
+    </iframe>
+
+    <h1>Configurando tamanho</h1>
+    <p>Configurando tamanho em CSS</p>
+    <iframe src="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/" frameborder="0">
+    Acesso o <a href="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/">Google</a>.
+    <p>Sua página não é compatível com iframe</p>
+    </iframe>
+
+    <h1>Outro parámetro relacionado a barra de rolágem </h1>
+    <p>"auto" , "yes" ou "no" vide caderno</p>
+    <iframe src="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/" frameborder="0" height="500" scolling="no">
+    Acesso o <a href="https://alissontx.github.io/Portf-lio-Alisson-Teixeira/">Google</a>.
+        <p>Sua página não é compatível com iframe</p>
+    </iframe>
+
+    <h1>Iframe com conteúdo local</h1>
+    <p>Inserindo iframe local</p>
+    <iframe src="paginas-extras/pag0.html" frameborder="0">
+        <p>Sua página não é compatível com iframe</p>
+    </iframe>
+
+
+</body>
+</html
